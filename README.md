@@ -3,6 +3,10 @@
 A simple MCP (Model Context Protocol) server for getting NBA data through [nba_api](https://github.com/swar/nba_api). 
 This server allows LLMs to retrieve live game data, player stats, team stats, game logs, team standings, and more.
 
+<a href="https://glama.ai/mcp/servers/@stevenyuser/nba_mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@stevenyuser/nba_mcp/badge" alt="NBA Server MCP server" />
+</a>
+
 ## Demo
 https://github.com/user-attachments/assets/ce448f94-0226-4303-95e2-19f125a83a02
 
